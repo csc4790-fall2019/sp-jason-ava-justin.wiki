@@ -7,11 +7,11 @@ For our project, we will be create a website that performs the function of senti
   A user will be able to see the displayed sentiment for their preferred company, and will also be able to view the correlation of the company's historical sentiment and equity price history. 
 </div> 
 
+<h1>
+Technology Stack 
+</h1>
 <div>
-Technologies:
-
 Language: Python
 Tech Stack: Flask (Web Framework), React(Front-end), Mongo(Database)
 Possible API's for collecting data: Twitter API, Guardian API, or CNN API
-
 </div>

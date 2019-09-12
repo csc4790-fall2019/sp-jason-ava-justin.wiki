@@ -18,3 +18,5 @@ Possible API's for collecting data: Twitter API, Guardian API, CNN API, New York
 API for stocks: Alpha Vantage
 API for data visualization: Google Charts API
 </div>
+
+**jdob**: :white_check_mark: 9/12/19

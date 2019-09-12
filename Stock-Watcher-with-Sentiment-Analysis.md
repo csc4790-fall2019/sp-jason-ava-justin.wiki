@@ -14,4 +14,5 @@ Technology Stack
 Language: Python
 Tech Stack: Flask (Web Framework), React(Front-end), Mongo(Database)
 Possible API's for collecting data: Twitter API, Guardian API, or CNN API
+API for stocks: Alpha Vantage 
 </div>

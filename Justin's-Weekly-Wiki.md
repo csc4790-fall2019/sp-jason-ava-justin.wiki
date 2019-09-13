@@ -1,3 +1,8 @@
 # Weekly Report 
 ### 9/13/2019
+This weeks work was mostly focused on research and understanding what exactly our group is trying to do. A key component of our projects involves getting data for sentiment analysis. This week I did some research into what possible APIs we would be able to use. I did some research on the New York Times and CNN APIs, and I think we would be able to use them. 
+
+Next weeks plan is for our group to finalize our tech stack and start building the skeleton frame of our project. Once we have this, we can divide our tasks and start building. Furthermore, we need to figure out exactly what information we want to store in the database. 
+
+There are no current roadblocks in the way. 
 

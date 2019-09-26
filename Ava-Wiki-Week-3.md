@@ -1,1 +1,3 @@
 For week 3, I suggested to my team that we use Alpha Vantage in obtaining stock data. With this, I helped contribute in writing code with Justin and Jason on my laptop for making API calls to Alpha Vantage for closing stock price data. For a proof of concept, we are using Tesla to show the stock price data for in the month of August 2019. In the near future, we are going to make it dynamic so users can see the stock price for whatever time period they want. 
+
+RoadBlocks : We need to figure out the range of companies that the user will be able to obtain stock price data and sentiment for. Should we just do the Fortune 100 companies? Not every company has a significant amount of news spotlight on them to get accurate sentiment results. 

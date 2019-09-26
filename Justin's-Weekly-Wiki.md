@@ -6,3 +6,7 @@ Next weeks plan is for our group to finalize our tech stack and start building t
 
 There are no current roadblocks in the way. 
 
+### 9/20/2019
+The week's work was mostly focused on setting up our tech stack. I did some more research on how to use Python and React in one application. Furthermore, we are going to be using Flask, so this week Jason, Ava, and I met up to install Flask and we created the run.py python script. 
+
+### 9/27/2019

@@ -1,0 +1,1 @@
+For week 2, I helped my team members set up flask because that is what we are using for the main web framework. In addition, we installed python and are using Atom as our text editor for doing the project. 

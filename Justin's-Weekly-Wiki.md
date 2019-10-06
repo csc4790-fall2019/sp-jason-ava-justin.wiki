@@ -18,6 +18,9 @@ In this week's work, me, Jason, and Ava worked togther to begin adding new featu
 
 Next weeks work will focus on transitioning the html front end into a react front end. We will also begin using news article APIs, such as the New York Times API to retrieve information about a company. We will need to work on how we will retrieve all this data from the APIs we use and figure out where we will store that information. The next step after that will be sending that data into the TextBlob library to get a polarity score. 
 
-There are no new road blocks. 
+There are no new road blocks.
+
+### 9/27/2019
+I have been doing some research on how to use python and react in the same application. We are trying to switch from an HTML front end to React.  
 
 

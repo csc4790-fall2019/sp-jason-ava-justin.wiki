@@ -23,4 +23,6 @@ There are no new road blocks.
 ### 9/27/2019
 I have been doing some research on how to use python and react in the same application. We are trying to switch from an HTML front end to React.  
 
+More updates to come.
+
 

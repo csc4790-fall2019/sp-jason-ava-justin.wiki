@@ -1,0 +1,3 @@
+Currently we are trying to find ways to seamseemlesslyessly integrate flask with react so we can create a sophisticated front end for our website. We are planning on making the front end extremely intuitive for users to use so they can easily see the current/ past sentiments for companies of their choosing. 
+
+In addition, we are still working on testing the collection of data from API's and seeing in what ways we want to store polarity scores so we can display them on the front end. We are also trying to find more API's so we can collect more news article titles for a certain company

@@ -25,4 +25,10 @@ I have been doing some research on how to use python and react in the same appli
 
 More updates to come.
 
+### 10/10/2019
+In this week's work, I had spent a lot of time setting up our template for our web app with python-flask as the back end and react as the front end. I had found a template for how to do this on Github, so I was learning how to use it and seeing if it could work. Up until class on Thursday, it seemed promising. However, in class we realized that it would be a lot easier to completely separate the back end and the front end and create a REST api between the two. Me and Jason has started looking into this on Thursday, and it seems way easier than what we had. 
+
+In next week's work we will continue looking into this REST api and separating the business logic and the front end. I think it makes much more sense, and we will create different apis and send data in json formats that the front end will will use. 
+
+I do not think there are any road blocks as of now.  
 

@@ -22,3 +22,7 @@ Watching videos and learning more about deploying a React app on a Flask server.
 <h2>10/11/2019</h2>
 
 This week we implemented an integration of React and Flask and we’re able to see the react components rendered on screen. While this was good experience getting to know the technology, we decided to take a different approach going forward.  Planned out the separation of the business logic layer on the flask layer and will set up an API to communicate with the react front end 
+
+<h2>10/18/2019</h2>
+
+Created endpoint with Flask to respond to requests with JSON.  Starting thinking about how many endpoints will be needed to satisfy all requests.  Made progress processing article headlines into sentiments.

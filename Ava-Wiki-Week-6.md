@@ -1,0 +1,1 @@
+This week we were able to successfully create an endpoint for the communication between Flask and React. 

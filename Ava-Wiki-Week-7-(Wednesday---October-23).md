@@ -1,0 +1,2 @@
+For this week, we were able to start parsing through JSON objects in the guardian and collecting web titles to be used for calculating the sentiment. We also were able to test in passing JSON objects from the backend, flask, to the front end which is React. Now we have to starting thinking about how we will be forming these JSON objects and what information we will be passing in each JSON object. Will we pass the polarity scores and stock prices all together in one JSON object?
+ 

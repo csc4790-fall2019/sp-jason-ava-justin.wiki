@@ -32,3 +32,10 @@ In next week's work we will continue looking into this REST api and separating t
 
 I do not think there are any road blocks as of now.  
 
+### 10/24/2019
+This week's work was mostly focused on connecting the front end with the back end, so that React would consume an API from Flask and Python. We used Flask to create a REST API and had React consume the API by making HTTP requests to it. I spent a lot of time looking into how to make any APIs that we would need. I first made the stockdata API. A user would call this API and ask for stock data about a given company for a given month. Then I started the polarity API in which a user would call this API and ask for the polarity score for a given company. It was interesting building out these APIs, especially when Jason was using the stockdata API in the front end and thinking about how end users should use it and what exactly the data should look like. 
+
+Next weeks work will consist of further building out and polishing other APIs that will be used, especially the Polarity score API. Some work will need to be done in gathering data from news article APIs to run a polarity analysis on. Furthermore, now that the Front-end is fully react, we could begin polishing the front end with more features. 
+
+No current roadbloacks. 
+

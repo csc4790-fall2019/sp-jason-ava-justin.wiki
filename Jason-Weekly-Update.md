@@ -26,3 +26,13 @@ This week we implemented an integration of React and Flask and we’re able to s
 <h2>10/18/2019</h2>
 
 Created endpoint with Flask to respond to requests with JSON.  Starting thinking about how many endpoints will be needed to satisfy all requests.  Made progress processing article headlines into sentiments.
+
+<h2>10/25/2019</h2> 
+
+Got the entire pipeline working properly of Flask as a backend host for APIs communicating with the React frontend.  Also got Google charts working with React on the frontend.  Had to troubleshoot stock data being queried from the AlphaVantage API and sending that to the React frontend to put into Google Charts API.
+
+<h2>11/1/2019</h2> 
+
+Spent a lot time time doing UI updates and figuring out how styling will go.  Looked at template libraries to decide how to style and organize components.   Also began to explore feasibility of using the Twitter API to gather sentiments now that developer account was approved.
+
+

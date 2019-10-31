@@ -1,0 +1,1 @@
+This week I have been working on getting together all the APIS I need for the public articles. I have been  making methods for each API in order to retrieve the proper article titles. In addition, we also did some work with react for the front end to make the graph look better. 

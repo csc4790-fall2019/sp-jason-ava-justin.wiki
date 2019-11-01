@@ -39,3 +39,12 @@ Next weeks work will consist of further building out and polishing other APIs th
 
 No current roadbloacks. 
 
+### 11/1/2019
+This week's work was mostly focused on making the polarity scores API. A user would call this API and ask for the polarity data for a given company. In our application, this data will be plotted on the same graph as the stock data. Since the stock data API we currently have right now returns stock data for a given month, the polarity scores will need to be for a given month. Furthermore, because of this, we will need to run sentiment analysis on news information for each day, or at least the same time frame as the stock data, which is every day for a month. Right now, the way I built the polarity api is to create a dictionary called daily_news whose keys are the days of a given month and values are the news feeds of that company. 
+
+In the next coming weeks, we will need to populate this dictionary with data from news feed APIs, twitter, etc. I then created a method that iterates through a dictionary d, and creates a new dictionary with its values being the polarity score of the values of d. As of now the polarity API is set up to return a dictionary of polarity scores, which a user of the front end could parse through and in our case, plot on a graph. 
+
+I have also been looking into other uses of the alphavantage api to possibly give us stock data for more than one month. It essentially all depends on how much data we can get from news feeds and what not. 
+
+For the rest of this week, I am going to continue working on the polarity API. There are no current road blocks. 
+

@@ -46,5 +46,5 @@ In the next coming weeks, we will need to populate this dictionary with data fro
 
 I have also been looking into other uses of the alphavantage api to possibly give us stock data for more than one month. It essentially all depends on how much data we can get from news feeds and what not. 
 
-For the rest of this week, I am going to continue working on the polarity API. There are no current road blocks. 
+There are no current road blocks. 
 

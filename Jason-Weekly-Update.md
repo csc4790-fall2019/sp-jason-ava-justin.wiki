@@ -35,4 +35,6 @@ Got the entire pipeline working properly of Flask as a backend host for APIs com
 
 Spent a lot time time doing UI updates and figuring out how styling will go.  Looked at template libraries to decide how to style and organize components.   Also began to explore feasibility of using the Twitter API to gather sentiments now that developer account was approved.
 
+<h2>11/8/2020</h2>
 
+Reformatted the front end to not just display data for the TSLA ticker, but to query and display any ticker that is inputted in the front end by the user.  Considered implementing this functionality with a text box, but decided on a dropdown menu so that we can make sure the ticker that is passed to the backend is one that exists.  This design decision may be rethought if additional functionality is needed in the future.

@@ -1,0 +1,1 @@
+This week I didn’t get to work much on the project because I had two tests and Two quizzes this week. But I am going to work on changing the algorithms that fetches data from alpha vantage on Sunday . I am going to make it so a user can get stock data for multiple months instead of one. 

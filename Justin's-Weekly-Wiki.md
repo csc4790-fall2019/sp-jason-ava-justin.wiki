@@ -48,3 +48,10 @@ I have also been looking into other uses of the alphavantage api to possibly giv
 
 There are no current road blocks. 
 
+### 11/8/2019
+
+This week I spent a little bit of time finalizing the polarity API I had started last week. I think it is about ready to begin feeding data into to further test it. Therefore, the rest of my work this week was spent looking into News Feed APIs to use in our project. Right now, I am at a point where I just need to gather data. I have been looking into a few News APIs such as Times New Roman and NEWS. I started setting up the NEWs API and going through its documentation to figure out the best way to use it. I created a method that given a company name and date range returns articles in that range with the given company mentioned in the article or the title. I have also been cleaning up our repo and deleting unnecessary code. 
+
+Next weeks work will be to start feeding the outputs of these APIs into the polarity method I wrote last week. 
+
+There are no current roadblocks. 

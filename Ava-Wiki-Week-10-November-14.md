@@ -1,1 +1,3 @@
 This week, I rewrote the Guardian method that calls the guardian API. I was able to figure out how to pull all articles from all pages from the JSON response. However, there are ALOT of articles. When I queried articles from January 1 2019 up until now, It was returning thousands of articles and taking minutes to return all of them. From here, we have to see if we should use a database or just retrieve less articles for polarity scores. 
+
+In addition, I also retrieved the dates for each article so I made a dictionary of dates and titles for future use in the method. 

@@ -38,3 +38,7 @@ Spent a lot time time doing UI updates and figuring out how styling will go.  Lo
 <h2>11/8/2020</h2>
 
 Reformatted the front end to not just display data for the TSLA ticker, but to query and display any ticker that is inputted in the front end by the user.  Considered implementing this functionality with a text box, but decided on a dropdown menu so that we can make sure the ticker that is passed to the backend is one that exists.  This design decision may be rethought if additional functionality is needed in the future.
+
+<h2>11/15/2020</h2>
+
+Worked with the Ava and Justin to start getting more titles from various APIs to run sentiment analysis on.  Figuring out how to parse these titles into date seperated categories and plotting them with the corresponding date seperated stock data from alphavantage. Working on plotting these two lines together on the chart to be displayed in the UI.

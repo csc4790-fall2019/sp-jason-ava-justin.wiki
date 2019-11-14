@@ -55,3 +55,13 @@ This week I spent a little bit of time finalizing the polarity API I had started
 Next weeks work will be to start feeding the outputs of these APIs into the polarity method I wrote last week. 
 
 There are no current roadblocks. 
+
+### 11/14/2019
+
+As I stated last week, this weeks work was a lot about getting data from different news APIs such as guardian and news. I began working more on the news API until I realized the free version of the api only let me query for the past two months. This was very annoying becuase that was never mentioned on their site. After Ava had finished a lot of the Guardian API, I began to test it with the polarity API. Most of the work this week was making the Polarity API more refined. I added to parameters to it for startDate and endDate so that a user could query it for polarity of a company for a given date range. The polarity api then calls the guardian api which returns a dictionary of titles pertaining to the company specified in the request. I then had the polarity API send that dictionary into a method that would run the polarity on the given titles and return that. Once that was done, I sorted the dicted by date. 
+
+Furthermore, we realized that since the guardian api takes key words such as 'Google' and not their ticker 'GOOGL', I made a dictionary that has a bunch of popular companies and their tickers. The polarity api checks the ticker passed into it, and calls the guardian api with the string related to that ticker. 
+
+I also added some errorhandlers in case a user put a wrong date format or invalid ticker. There was a good amount of time spent connecting togther different methods and apis in this week, but I think we are at a good spot. 
+
+One of the questions we had was what to do when a api returns back ALOT of information and takes a very long time and how to shorten that. We will ask more in class. Other than that no roadblocks. 

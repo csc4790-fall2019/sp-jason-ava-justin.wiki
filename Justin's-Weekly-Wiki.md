@@ -65,3 +65,9 @@ Furthermore, we realized that since the guardian api takes key words such as 'Go
 I also added some errorhandlers in case a user put a wrong date format or invalid ticker. There was a good amount of time spent connecting togther different methods and apis in this week, but I think we are at a good spot. 
 
 One of the questions we had was what to do when a api returns back ALOT of information and takes a very long time and how to shorten that. We will ask more in class. Other than that no roadblocks. 
+
+### 11/21/2019
+
+Most of my work this week was looking into using a database for our project. We decided that we will need to store polarity scores about a company in a database, so that the wait time of the application is reasonable. In our sprint, we showed that it takes about 14 seconds to run the news apis for a single month, so if we expand our application to show stock data for an entire year it would take way too long of a wait time. Therefore, we decided to use a database. I have been looking in AWS Dynamo DB as our option. It took me some time to set it up and configure the db but I have a small temporary version of it set up. A lot of my time has been understanding how to use it. With the remaining time I have this week, I will get it ready to be used with data we need in our Project and begin populating it. The other focus of my week was expanding the stock data to be a year and not just one month. 
+
+There do not seem to be any current roadbloacks. 

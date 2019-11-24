@@ -1,1 +1,0 @@
-This week we made more progress. Guardian API not be enough because when you filter the titles to have the company name it returns a lot less articles. With this, I started playing around we the News Api also. We are looking to find databases to store all the polarity scores in and are leaning towards mysql or a cloud based database 

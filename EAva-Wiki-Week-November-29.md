@@ -1,0 +1,1 @@
+Justin was able to get the cloud database up and running. With this, we were able to test it on different laptops to make sure it was working properly and it was. Now we are going to focus on populating the database with polarity scores and possibly stock prices for different companies. However, not much progress other than this was Made due to the holiday. 

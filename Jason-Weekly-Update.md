@@ -35,14 +35,18 @@ Got the entire pipeline working properly of Flask as a backend host for APIs com
 
 Spent a lot time time doing UI updates and figuring out how styling will go.  Looked at template libraries to decide how to style and organize components.   Also began to explore feasibility of using the Twitter API to gather sentiments now that developer account was approved.
 
-<h2>11/8/2020</h2>
+<h2>11/8/2019</h2>
 
 Reformatted the front end to not just display data for the TSLA ticker, but to query and display any ticker that is inputted in the front end by the user.  Considered implementing this functionality with a text box, but decided on a dropdown menu so that we can make sure the ticker that is passed to the backend is one that exists.  This design decision may be rethought if additional functionality is needed in the future.
 
-<h2>11/15/2020</h2>
+<h2>11/15/2019</h2>
 
 Worked with the Ava and Justin to start getting more titles from various APIs to run sentiment analysis on.  Figuring out how to parse these titles into date seperated categories and plotting them with the corresponding date seperated stock data from alphavantage. Working on plotting these two lines together on the chart to be displayed in the UI.
 
-<h2>11/22/2020</h2>
+<h2>11/22/2019</h2>
 
 Researched different component templating libraries to use to style the front end.  Looked into libraries called Rebass and styled-components that are popular for working with React.  Decided to go with Rebass because it is easier to use for simple applications and our page does not need complicated front end functionality.  Began to implement front end with Rebass.
+
+<h2>11/29/2019</h2>
+
+Spent more time getting familiar with Rebass and making some UI updates.  Not too much progress this week due to the holiday.

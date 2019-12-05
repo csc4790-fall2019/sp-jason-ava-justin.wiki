@@ -50,3 +50,7 @@ Researched different component templating libraries to use to style the front en
 <h2>11/29/2019</h2>
 
 Spent more time getting familiar with Rebass and making some UI updates.  Not too much progress this week due to the holiday.
+
+<h2>12/6/19</h2>
+
+Did some refactoring on the front end to prepare the application for final changes to be made in terms of lengths of time supported by the graph.  Worked with Ava and and Justin on refactoring the backend to look into supporting data from other apis to enhance the accuracy of the data collected.  Also working on expanding time period.

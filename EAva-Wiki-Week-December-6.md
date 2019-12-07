@@ -1,1 +1,0 @@
-This week we focused mostly on the creation of our powerpoint for the 90 second lightening talk. With regard to the project, we focused on working with the database and populating it with appropriate data.  

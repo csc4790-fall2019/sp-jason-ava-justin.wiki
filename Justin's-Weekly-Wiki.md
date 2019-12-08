@@ -72,8 +72,12 @@ Most of my work this week was looking into using a database for our project. We 
 
 There do not seem to be any current roadbloacks. 
 
-###11/30/2019
+### 11/30/2019
 
 This weeks work was soley focused on the dynamoDB database. I spent a lot of time configuring it, and getting it ready for use. I made sure that the DB was cloud base, so I made sure I could access it on another laptop while I was home at Thanksgiving, which it is in fact is. After that I realized the original schema I had created was not goood, so I redesigned it with a new composite primary key. After this I began to actually put data into it by calling the polarity api we wrote and putting that data into the database. From here I began querying the DB to make sure that was working. (this is where I realized I had a problem with the original schema and had to change it). After making some changes, scrapping the old table I had, I made a new one. I was able to successfully query the database. An example query I did was retrieving all the polarity scores for the month of April and the Company being Google, which it was able to succesfully return. 
 
 Moving forward, I will continue to populate the DB, and then move my queries to the polarity API we have. There are no current roadblocks. 
+
+### 12/8/2019
+
+I had an extremely busy week, so I was not able to work much on the project. However, I finished up all my other work yesterday, so today I will begin really grinding on the project. Rest of the update will come later today. 

@@ -81,3 +81,6 @@ Moving forward, I will continue to populate the DB, and then move my queries to 
 ### 12/8/2019
 
 I had an extremely busy week, so I was not able to work much on the project. However, I finished up all my other work yesterday, so today I will begin really grinding on the project. Rest of the update will come later today. 
+
+*Update:
+I finished populating the DB with all the polarity scores and company information for Microsoft, Telsa, Apple, and Facebook. I then created a v2 of the polarity api that queries the DB based on company, startDate, and endDate passed to the api. So essentially now we have two polarity apis (v1 and v2) that do the same thing but v2 queries the DB. The new api is extremely fast (obviously). I might start adding more companies into the DB besides Microsoft, Telsa, Apple, and Facebook.
